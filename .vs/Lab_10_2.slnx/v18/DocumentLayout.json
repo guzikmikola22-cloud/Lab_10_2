@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Student\\Lab_10_2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FC1970DE-DCFC-1AC6-3CF6-429CE6F67F40}|UnitTest_10_2\\UnitTest_10_2.vcxproj|C:\\Student\\Lab_10_2\\UnitTest_10_2\\UnitTest_10_2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FC1970DE-DCFC-1AC6-3CF6-429CE6F67F40}|UnitTest_10_2\\UnitTest_10_2.vcxproj|solutionrelative:UnitTest_10_2\\UnitTest_10_2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9BCEAFB6-E01E-4727-AE02-6E659ACFCCE9}|Lab_10_2\\Lab_10_2.vcxproj|C:\\Student\\Lab_10_2\\Lab_10_2\\Lab_10_2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9BCEAFB6-E01E-4727-AE02-6E659ACFCCE9}|Lab_10_2\\Lab_10_2.vcxproj|solutionrelative:Lab_10_2\\Lab_10_2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest_10_2.cpp",
+              "DocumentMoniker": "C:\\Student\\Lab_10_2\\UnitTest_10_2\\UnitTest_10_2.cpp",
+              "RelativeDocumentMoniker": "UnitTest_10_2\\UnitTest_10_2.cpp",
+              "ToolTip": "C:\\Student\\Lab_10_2\\UnitTest_10_2\\UnitTest_10_2.cpp",
+              "RelativeToolTip": "UnitTest_10_2\\UnitTest_10_2.cpp",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAABoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-15T17:36:54.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Lab_10_2.cpp",
+              "DocumentMoniker": "C:\\Student\\Lab_10_2\\Lab_10_2\\Lab_10_2.cpp",
+              "RelativeDocumentMoniker": "Lab_10_2\\Lab_10_2.cpp",
+              "ToolTip": "C:\\Student\\Lab_10_2\\Lab_10_2\\Lab_10_2.cpp",
+              "RelativeToolTip": "Lab_10_2\\Lab_10_2.cpp",
+              "ViewState": "AgIAACcAAAAAAAAAAAAcwCwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-15T17:22:41.584Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
